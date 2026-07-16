@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Cat and Dog</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans|Righteous" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+    <div class="wrapper">
+      <div class="menu">
+        <div class="sol-menu left">
+          <a href="index.html">Connect with us</a>
+        </div>
+
+        <form action="" class="arama-formu left">
+          <input type="text" name="ara" class="arama" placeholder="Search...">
+        </form>
+
+        <div class="sag-menu right">
+          <a href="index.html">HOME PAGE</a>
+          <a href="iletisim.html">CONTACTS</a>
+          <a href="kediler.html">CATS</a>
+          <a href="kopekler.html">DOGS</a>
+          <a href="aboutus.html">ABOUT US</a>
+        </div>
+      </div>
+
+      <div class="kapak">
+        <div class="profil-resmi">
+          <img src="C:\Users\M. SÜMEYYE YÜKSEL\Pictures\Screenshots\Ekran görüntüsü 2025-05-02 172719.png" alt="">
+        </div>
+      </div>
+
+      <!-- Form: Artık /gonder adresine POST isteği gönderiyor -->
+      <form action="/gonder" method="POST">
+        <h2>Contact Us</h2>
+
+        <label for="isim">Your Name:</label><br>
+        <input type="text" id="isim" name="isim" required><br><br>
+
+        <label for="message">Why do you want to reach us?</label><br>
+        <textarea id="message" name="mesaj" cols="30" rows="10" placeholder="Write your message here..." required></textarea><br><br>
+
+        <button type="submit">Send</button>
+      </form>
+
+    </div>
+  </div>
+
+</body>
+</html>
+
